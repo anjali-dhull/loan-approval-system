@@ -117,8 +117,8 @@ Enter the applicant's financial and personal details below to run the assessment
 
 developer_info = """
 ### About the Developer
-**Created by:** Anjali
-**Roll no:**28240359
+**Created by:** Anjali/n
+**Roll no:**28240359/n
 **College Name:**Panipat Institiute Of Engineering and Technology
 
 * **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL_HERE)
