@@ -117,12 +117,7 @@ Enter the applicant's financial and personal details below to run the assessment
 
 developer_info = """
 ### About the Developer
-### Project By
-- **Name:** Anjali
-- **Roll No.:** 28240359
-- **College:** PIET
-""",
-)
+**Created by:** Anjali
 
 * **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL_HERE)
 * **GitHub:** [Check out my projects](YOUR_GITHUB_URL_HERE)
